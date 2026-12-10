@@ -1,0 +1,24 @@
+# XcodeGen fragment: one version for the app and every extension. Without the two Info.plist keys an extension's
+# generated Info.plist says 1.0: the build shows up in App Store Connect as 1.0, and an extension whose version
+# differs from the app's is refused at upload.
+settings:
+  base:
+    MARKETING_VERSION: "1.2.0"        # the App Store version, CFBundleShortVersionString
+    CURRENT_PROJECT_VERSION: "1"      # the build number, CFBundleVersion: raise it for every upload
+targets:
+  App:
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # Every permission the binary can ask for needs its purpose string, or the upload is refused.
+        NSLocalNetworkUsageDescription: Finds your other devices on the local network.
+        NSBonjourServices: ["_example._udp"]
+        NSBluetoothAlwaysUsageDescription: Connects to your own devices when they share no network.
+  AppExtension:
+    info:
+      path: Extension/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)

@@ -1,0 +1,3 @@
+<App> needs no account and no server. To try it on a single device: <the exact first-run steps, with the button names as they appear>. Then <where the main features are, including extensions: Settings > General > AutoFill & Passwords > <App>; Settings > General > Keyboard > Keyboards > Add New Keyboard > <App>>.
+
+<What needs a second device, and that it is optional for review.> <Each permission and the one thing it is used for: "Local network access is used only to ...", "the camera only to scan QR codes".>

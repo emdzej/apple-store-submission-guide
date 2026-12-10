@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- A sandboxed Mac App Store app that syncs on the local network, uses Bluetooth, and reads and writes files the
+     user picks. Ask only for what the app uses: each entitlement is something App Review may ask about. -->
+<plist version="1.0">
+<dict>
+  <key>com.apple.security.app-sandbox</key><true/>
+  <key>com.apple.security.network.client</key><true/>
+  <key>com.apple.security.network.server</key><true/>
+  <key>com.apple.security.device.bluetooth</key><true/>
+  <key>com.apple.security.files.user-selected.read-write</key><true/>
+  <!-- Keep access to a folder the user chose, across launches (security-scoped bookmarks). -->
+  <key>com.apple.security.files.bookmarks.app-scope</key><true/>
+  <!-- Shared with the app's extensions. On macOS a team-prefixed group needs no portal registration. -->
+  <key>com.apple.security.application-groups</key>
+  <array><string>$(TeamIdentifierPrefix)com.example.app</string></array>
+</dict>
+</plist>

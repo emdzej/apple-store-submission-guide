@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- A command-line helper inside a sandboxed Mac app (Contents/MacOS/helper), started by the app with
+     Process or posix_spawn. It runs in the app's sandbox. These two keys and nothing else: Apple documents that a
+     child with inherit and any other entitlement is terminated at launch. Sign it with this file, hardened runtime
+     and a unique identifier such as com.example.app.helper (docs/06-mac-sandbox.md has the codesign line). -->
+<plist version="1.0">
+<dict>
+  <key>com.apple.security.app-sandbox</key><true/>
+  <key>com.apple.security.inherit</key><true/>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+<App> is a menu bar app: it has no Dock icon. After launch, click its icon in the menu bar and choose "<first menu item>". It needs no account. To try it on one Mac: <three or four concrete steps that reach the main feature>.
+
+Shortcuts: <each global shortcut and what it does>.
+
+Accessibility (optional, asked for at first launch): used only to <each use, concretely>. Without it <what still works>.
+
+App Sandbox: no temporary exception entitlements. The bundled helper <name> in Contents/MacOS is signed with com.apple.security.inherit and runs inside the app's sandbox; it stops when the user quits the app. Network client and server are used to <why>, Bluetooth to <why>, user-selected files for <why>.
+
+<What needs a second device or a server, and that it is optional for review.>

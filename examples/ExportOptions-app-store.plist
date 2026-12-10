@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- xcodebuild -exportArchive -archivePath App.xcarchive -exportPath out -exportOptionsPlist this.plist
+     -allowProvisioningUpdates. destination "upload" sends it to App Store Connect; "export" writes the .ipa/.pkg. -->
+<plist version="1.0">
+<dict>
+  <key>method</key><string>app-store-connect</string>
+  <key>destination</key><string>upload</string>
+  <key>signingStyle</key><string>automatic</string>
+  <key>teamID</key><string>TEAMID1234</string>
+  <!-- Keep the version and build number from the project; raise CURRENT_PROJECT_VERSION yourself. -->
+  <key>manageAppVersionAndBuildNumber</key><false/>
+  <key>uploadSymbols</key><true/>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+{
+  "prefix": "mac",
+  "size": [2880, 1800],
+  "bleed": false,
+  "locales": { "en": "en-US", "pl": "pl" },
+  "top": [40, 46, 84],
+  "bottom": [14, 17, 38],
+  "title_color": [255, 255, 255],
+  "subtitle_color": [255, 176, 92],
+  "shots": [
+    { "file": "main", "captions": {
+      "en": ["Copy on your phone. Paste on your Mac.", "The newest clip from another device, one shortcut away"],
+      "pl": ["Kopiujesz na telefonie. Wklejasz na Macu.", "Najnowszy wycinek z innego urządzenia pod jednym skrótem"] } },
+    { "file": "detail", "captions": {
+      "en": ["One-time codes built in", "And AutoFill in Safari and apps"],
+      "pl": ["Kody jednorazowe w zestawie", "I autouzupełnianie w Safari i aplikacjach"] } }
+  ]
+}
