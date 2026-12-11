@@ -33,6 +33,17 @@ notes before the first submission and the messages should not come at all.
 Android references." This came back for an iOS app whose screenshots showed no Android at all: the description
 listed "Linux, Windows and Android". The message names screenshots, but the description counts too.
 
+What was removed, as an example:
+
+| | Before | After |
+|---|---|---|
+| Description | "keeps your clipboard history and your passwords on your own devices — iPhone, iPad, Mac, Linux, Windows and Android — and syncs them directly between them. On your Wi-Fi, over a VPN such as a tailnet, or over Bluetooth" | "... on your own devices — iPhone, iPad and Mac — and syncs them directly between them. On your Wi-Fi, over your own private network, or over Bluetooth" |
+| Description, last lines | "Hush is free software under the GNU GPL. The code is on GitHub, so you don't have to take my word for any of this." and the author credit | removed |
+| Screenshot 6 caption | "Buy once. No subscription." / "Free software under the GNU GPL" | screenshot deleted |
+
+The app itself still syncs with Android, Windows and Linux, and its own screens may say so. Store text and images
+may not.
+
 - Name only Apple platforms in the description, keywords, promotional text, captions and screenshots. "Your other
   devices" is fine; "Windows" or "Android" is not.
 - Check the screenshots for device names (a "Pixel" or "Galaxy" in a device list) and captions, not only the UI.
