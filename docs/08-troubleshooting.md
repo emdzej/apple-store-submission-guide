@@ -23,3 +23,6 @@
 | Store screenshot rejected | Wrong size, or an alpha channel | Exact size from 04, flattened to RGB |
 | Section titles clipped in a glass pill on macOS 26 | A large custom `Text` in `ToolbarItem(.navigation)` | `.sharedBackgroundVisibility(.hidden)` on that item (macOS 26+) |
 | Screenshot shows the developer's LAN addresses or device names | Real network data in the demo | Demo mode with no discovery and fixed addresses (04) |
+| Automated message: `network.server` "does not appear to have matching functionality" | The listener is in a helper, or nothing explains it | Reply and add to the notes: what listens, port, Bonjour type, who connects, authentication. Or remove the entitlement (07) |
+| Automated message: "the app contains VPN functionality" | "VPN" in the description, or `NetworkExtension` linked | Reply and add to the notes: no VPN, what NetworkExtension is for, the three answers (07). Reword to "a private network" next time |
+| Guideline 2.3.10: "third-party platforms", "remove Android references" | Other platforms named in the description or a caption, even when the screenshots themselves show none | Name only Apple platforms in all store text and images, reply, resubmit (07) |

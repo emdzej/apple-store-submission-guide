@@ -11,7 +11,7 @@ With the right entitlement ([`examples/mac-app.entitlements`](../examples/mac-ap
 | Need | Entitlement | Notes |
 |---|---|---|
 | Outgoing connections | `network.client` | |
-| Listening (a QUIC/TCP server, Bonjour advertising) | `network.server` | Bonjour browsing and advertising worked inside the sandbox with both. Add `NSLocalNetworkUsageDescription` and `NSBonjourServices`. |
+| Listening (a QUIC/TCP server, Bonjour advertising) | `network.server` | Bonjour browsing and advertising worked inside the sandbox with both. Add `NSLocalNetworkUsageDescription` and `NSBonjourServices`. Automated review stops the submission unless the notes say what listens and why (07). |
 | Bluetooth | `device.bluetooth` | Plus `NSBluetoothAlwaysUsageDescription`. |
 | Files the user picks | `files.user-selected.read-write` | NSOpenPanel and NSSavePanel grant access to the chosen item. |
 | A folder kept across launches | `files.bookmarks.app-scope` | A security-scoped bookmark (below). |

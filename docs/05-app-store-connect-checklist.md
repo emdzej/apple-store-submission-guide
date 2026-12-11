@@ -74,10 +74,14 @@ On each version (iOS and macOS separately):
   - where the app is when it has no Dock icon (menu bar apps), or no icon at all (extensions);
   - every permission and the one thing it is used for;
   - what needs a second device, and that it is optional for review;
-  - on the Mac: Accessibility use, helpers, and that quitting stops them (06).
+  - on the Mac: Accessibility use, helpers, and that quitting stops them (06);
+  - on the Mac: why `network.server` is needed (what listens, on which port, who connects), if it is in the
+    entitlements: automated review asks otherwise;
+  - "no VPN functionality" if the text says VPN or the binary links `NetworkExtension` (07).
 
   Templates: [`examples/review-notes-ios.txt`](../examples/review-notes-ios.txt),
-  [`examples/review-notes-mac.txt`](../examples/review-notes-mac.txt).
+  [`examples/review-notes-mac.txt`](../examples/review-notes-mac.txt). Keep the real notes in App Store Connect,
+  not in a public repository (04).
 
 A Mac app with only standard entitlements has no "App Sandbox information" to fill in. That form is for
 **temporary exception** entitlements.

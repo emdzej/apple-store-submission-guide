@@ -35,7 +35,8 @@ Start from `assets/mac-app.entitlements`. Keep only what is used: `network.clien
 Bonjour), `device.bluetooth`, `files.user-selected.read-write`, `files.bookmarks.app-scope`,
 `application-groups` (team-prefixed on macOS). Purpose strings: `NSLocalNetworkUsageDescription`,
 `NSBonjourServices`, `NSBluetoothAlwaysUsageDescription`. Avoid temporary exceptions: each needs a justification
-form and invites rejection.
+form and invites rejection. `network.server` is checked automatically: if a helper listens, the review notes must
+say what listens, on which port and Bonjour type, who connects and why, or the submission is stopped.
 
 ## 3. Helpers
 
@@ -80,4 +81,5 @@ the user's focus: ask, run once, stop.
 
 Bundle ID = the iOS app's for universal purchase. `-destination 'generic/platform=macOS'`, export as a `.pkg`.
 Review notes: where the menu bar icon is, each Accessibility use, that helpers are inherit-sandboxed and stop on
-quit, and that there are no temporary exceptions.
+quit, that there are no temporary exceptions, what uses `network.server`, and "no VPN functionality" if the text
+mentions a VPN.

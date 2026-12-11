@@ -53,7 +53,7 @@ python3 -m venv /tmp/v && /tmp/v/bin/pip -q install pillow
 /tmp/v/bin/python scripts/frame-screenshots.py assets/captions.json raw/ screenshots/   # copy and edit the captions first
 ```
 
-`"size": "capture"` keeps simulator sizes, `"size": [2880, 1800]` is for Mac windows. Captions are store claims:
+`"size": "capture"` keeps simulator sizes, `"size": [2880, 1800]` is for Mac windows. Captions name only Apple platforms (Guideline 2.3.10). Captions are store claims:
 they must agree with the price ("Buy once", not "Free" on a paid app) and with features in this build.
 
 ## 5. Upload

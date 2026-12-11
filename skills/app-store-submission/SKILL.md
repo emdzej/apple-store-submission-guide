@@ -72,12 +72,16 @@ what it cannot see:
   **Save**. Unsaved means sold nowhere. Untick "available on Mac" / Vision Pro for an iPad app when a native Mac
   app exists.
 - **App Review**: contact (all four fields, entered by the user) and notes: first-run steps, where a menu bar app
-  is, each permission's purpose, and what needs a second device.
+  is, each permission's purpose, and what needs a second device. Answer automated checks up front: on the Mac,
+  what uses `network.server` (process, port, Bonjour type, who connects); "no VPN functionality" when the text
+  says VPN or the binary links `NetworkExtension`. Keep the real notes in App Store Connect, not in a public repo.
 - **Build**: "+" on the version, once VALID and compliance is answered.
 
 ## 6. Submit and release
 
-Add for Review on each version (iOS and macOS go in one submission), then Submit. After approval with manual
+Add for Review on each version (iOS and macOS go in one submission), then Submit. An "automated message" asking
+about an entitlement or VPN needs a reply **and** the same text in the review notes, then resubmit; no new build
+when the answer is text. After approval with manual
 release: check the agreement is Active, press Release, and only then publish links to
 `https://apps.apple.com/app/id<apple id>`.
 
@@ -86,3 +90,5 @@ release: check the agreement is Active, press Release, and only then publish lin
 - Do not submit, release, change price or availability, or accept agreements yourself. Tell the user the clicks.
 - Read-only API calls are fine. Ask before any write (`rename`, `text`, `shots`).
 - Store text and captions must match the build and the price. Re-read them when either changes.
+- Name only Apple platforms in store text, captions and screenshots (Guideline 2.3.10): "your other devices",
+  never "Windows" or "Android".

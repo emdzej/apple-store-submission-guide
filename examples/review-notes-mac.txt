@@ -4,6 +4,10 @@ Shortcuts: <each global shortcut and what it does>.
 
 Accessibility (optional, asked for at first launch): used only to <each use, concretely>. Without it <what still works>.
 
-App Sandbox: no temporary exception entitlements. The bundled helper <name> in Contents/MacOS is signed with com.apple.security.inherit and runs inside the app's sandbox; it stops when the user quits the app. Network client and server are used to <why>, Bluetooth to <why>, user-selected files for <why>.
+App Sandbox: no temporary exception entitlements. The bundled helper <name> in Contents/MacOS is signed with com.apple.security.inherit and runs inside the app's sandbox; it stops when the user quits the app. Bluetooth is used to <why>, user-selected files for <why>.
+
+Network server: <helper or app> listens for incoming <QUIC/TCP> connections on <UDP/TCP> port <port> and advertises itself with Bonjour (<_service._udp>), so <who connects to this Mac and why>. Connections go in both directions, so the app needs network.server to accept them as well as network.client to make them. <How connections are authenticated; who is refused.> To see it: <where the app shows the address and port, or what a second device does>.
+
+VPN: <App> has no VPN functionality. It does not create, configure or route traffic through a VPN, contains no Network Extension, and does not use NetworkExtension. <If the text mentions a VPN: "VPN" in the description means the user's own, separately installed VPN such as <product>.> <App> collects no user information <or: what it collects and why>, and nothing is shared with <the developer or> any third party.
 
 <What needs a second device or a server, and that it is optional for review.>

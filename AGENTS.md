@@ -73,6 +73,11 @@ scripts/asc.sh builds <bundle id>
 
 - The macOS version has its own text and screenshots. Write them for the Mac.
 - The text and captions must match the build and the price. Re-read them after any price or feature change.
+- Name only Apple platforms in store text, captions and screenshots (Guideline 2.3.10). "Your other devices", not
+  "Windows and Android".
+- Avoid "VPN" in store text unless the app is one: it triggers a VPN questionnaire. Write "a private network
+  such as Tailscale".
+- Review notes stay in App Store Connect, not in a public repository. Templates are in `examples/`.
 - Screenshots use demo data only: invented names, `example.com`, no real network, fixed demo addresses. Inspect
   every image before upload.
 - `fastlane deliver`: the key JSON field is `key` (content). Never pipe deliver into `head`. A macOS version with no
@@ -97,6 +102,8 @@ goes. Details: [`docs/06-mac-sandbox.md`](docs/06-mac-sandbox.md), skill `mac-ap
 - A sandboxed helper's keychain items: a **new service name**, or it reads another build's items and blocks on a
   prompt.
 - Quitting the app stops its helpers.
+- `network.server`: explain in the review notes what listens (process, port, Bonjour type) and who connects, or
+  the submission is stopped by an automated check.
 - When a real copy of the app runs on the same Mac, test with a separate port, a separate data directory, and no
   shared app group socket.
 
@@ -121,3 +128,5 @@ Then tell the user what the API cannot see: App Privacy published, Paid Apps Agr
 8. Reusing the iPhone description for the Mac.
 9. Looping GUI test runs on the user's Mac.
 10. Mac: a helper with extra entitlements next to `inherit`, or one that keeps running after Quit.
+11. Mac: `network.server` with no explanation in the review notes, or "VPN" in the text of an app that is not one.
+12. Other platforms (Android, Windows) named in the description or captions.

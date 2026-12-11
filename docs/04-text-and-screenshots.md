@@ -10,6 +10,13 @@
 Limits are characters, and App Store Connect counts them as it displays them. `keywords.txt` with a trailing
 newline from `echo` still fits if the text is exactly 100.
 
+**Name only Apple platforms** in the description, keywords, captions and screenshots (Guideline 2.3.10): no
+"Windows, Linux and Android", even when the app really syncs with them. Say "your other devices".
+
+Words that trigger automated review questions: **"VPN"** in the description (or a binary linking
+`NetworkExtension`) brings a VPN questionnaire even when the app only works *over* the user's own VPN. Prefer "a
+private network such as Tailscale", or answer it up front in the review notes (07).
+
 Write the macOS description for the Mac: its shortcuts, menu bar, Touch ID. Do not reuse the iPhone text with
 "Face ID" and "keyboard" in it. App Review reads both.
 
@@ -25,7 +32,9 @@ metadata/
   pl/    ...
 ```
 
-([`examples/metadata/`](../examples/metadata)). Keep `review_notes.txt` **outside** this folder (below).
+([`examples/metadata/`](../examples/metadata)). Keep App Review notes **out of this folder and out of a public
+repository**: they are written for the reviewer, name internals (ports, helpers, entitlements) and change with
+every rejection. App Store Connect copies them to the next version, so it is enough to keep them there.
 
 ```sh
 KEY=$(scripts/asc.sh fastlane-key)            # temporary JSON: key_id, issuer_id, key (the .p8 content)
