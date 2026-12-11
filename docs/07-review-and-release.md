@@ -41,7 +41,7 @@ What was removed, as an example:
 | Description, last lines | "Hush is free software under the GNU GPL. The code is on GitHub, so you don't have to take my word for any of this." and the author credit | removed |
 | Screenshot 6 caption | "Buy once. No subscription." / "Free software under the GNU GPL" | screenshot deleted |
 
-The app itself still syncs with Android, Windows and Linux, and its own screens may say so. Store text and images
+The app itself still syncs with Android, Windows and Linux, and its in-app text mentioning them was not flagged. Store text and images
 may not.
 
 - Name only Apple platforms in the description, keywords, promotional text, captions and screenshots. "Your other
